@@ -1,0 +1,295 @@
+canonical_identifier: bkk:krp/KR6b0008/v1
+canonical_location: https://kanripo.org/bkk/KR6b0008/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大乘本生心地觀經
+  identifiers:
+    alt_id:
+    - T03n0159
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T03/T03n0159.xml
+    old_id: T03n0159
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 宋
+  label: 宋
+  source_xml_id: wit5
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit10
+- short: 南藏
+  label: 南藏
+  source_xml_id: wit12
+- short: ？
+  label: ？
+  source_xml_id: wit13
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6b0008_000.yaml, hash: 'sha256:baf01ef9c6b5b6dcfca7b4db2eb3571208054a36f90b9585ce871acc038e550e'}
+  - {seq: 1, filename: KR6b0008_001.yaml, hash: 'sha256:d8f14028729d48592dffb691a8857840be7fcf1f3ac4ee33c6fe276df107126b'}
+  - {seq: 2, filename: KR6b0008_002.yaml, hash: 'sha256:ac95ddceb980d38b5090756eac7cedbd0423b5979f5651a0dfaa34f83e46bce6'}
+  - {seq: 3, filename: KR6b0008_003.yaml, hash: 'sha256:9fb4ac31305109733db68cdffc7090c3517f658732c5e2a9c552bcf0867303ec'}
+  - {seq: 4, filename: KR6b0008_004.yaml, hash: 'sha256:5cfb8c6c4c96359d7a1961e8d144e46235ad262eaefa9837029bad01793b2a9e'}
+  - {seq: 5, filename: KR6b0008_005.yaml, hash: 'sha256:3526e8ce171601bd7ee504fc34a921ffd84a49b5d1787b2c8213eb2e5b1d4eb5'}
+  - {seq: 6, filename: KR6b0008_006.yaml, hash: 'sha256:54362e629cdb95b78bcf556078649f33d5454206de825b6767c4d6b6f5b4df07'}
+  - {seq: 7, filename: KR6b0008_007.yaml, hash: 'sha256:9c79f3b43b9e8dc9fe1d8d2d49cf413236b09d5ed7004f2e0baff5ba5c3d9e6f'}
+  - {seq: 8, filename: KR6b0008_008.yaml, hash: 'sha256:a58e111d95ccbb6f1489974d96e726cc0ed11a3c85d9919de9491b40c59b36a4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6b0008_000.markers.yaml, hash: 'sha256:e55e2efd97532c8cc721be1c6e3adbdcc4058aef76eb8b6183bbe714451c8e6c'}
+  - {seq: 1, role: markers, filename: assets/KR6b0008_001.markers.yaml, hash: 'sha256:d17cd7d8de5962c76f18876b7e86943bc992b732a0dbc99dee15fb0f80fdfae0'}
+  - {seq: 2, role: markers, filename: assets/KR6b0008_002.markers.yaml, hash: 'sha256:3f74d0ba48ea8c1d49aa8cbca3fc7a254fc88574f02b47f43f6c2f51c84ddcf0'}
+  - {seq: 3, role: markers, filename: assets/KR6b0008_003.markers.yaml, hash: 'sha256:7a3e543d16de9fe21398530d6bd52b4b1becb26d75e74b3f4f0b9a77dbdded04'}
+  - {seq: 4, role: markers, filename: assets/KR6b0008_004.markers.yaml, hash: 'sha256:d710506130fd6d2da1c131c544a2cdecc2aaba4a1e3512d31a595d6daa51885a'}
+  - {seq: 5, role: markers, filename: assets/KR6b0008_005.markers.yaml, hash: 'sha256:b681ee17948ea04f6ecba54f4e2a8ddddfab7268699762d9cd3ef5a993050a6c'}
+  - {seq: 6, role: markers, filename: assets/KR6b0008_006.markers.yaml, hash: 'sha256:10dbf69238c848d894baec16f3d45a4cb0e961d25e9837f8a32fe4b3415ff596'}
+  - {seq: 7, role: markers, filename: assets/KR6b0008_007.markers.yaml, hash: 'sha256:5bddfab762bafc5485eb426fab1cf8271042c4302726b1c6175ce23777fd3747'}
+  - {seq: 8, role: markers, filename: assets/KR6b0008_008.markers.yaml, hash: 'sha256:6789be4416ad5ea04c8fe82b69f457c14eb95eeb1670f70fd9980e5a45f1f8d1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6b0008_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 大唐新翻譯大乘本生心地觀經序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0008_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7230
+  label: 大乘本生心地觀經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6b0008_T_001-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0008_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6041
+  label: 大乘本生心地觀經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0008_T_002-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 2 報恩品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0008_T_002-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0008_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6653
+  label: 大乘本生心地觀經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0008_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 8102
+  label: 大乘本生心地觀經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0008_T_004-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 3 厭捨品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0008_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 6289
+  label: 大乘本生心地觀經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0008_T_005-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 4 無垢性品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0008_T_005-mulu-2
+    span:
+    - body
+    - 4117
+    - 4117
+  label: 5 阿蘭若品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0008_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 6146
+  label: 大乘本生心地觀經卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0008_T_006-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 6 離世間品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0008_T_006-mulu-2
+    span:
+    - body
+    - 4619
+    - 4619
+  label: 7 厭身品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0008_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 5756
+  label: 大乘本生心地觀經卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0008_T_007-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 8 波羅蜜多品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6b0008_T_007-mulu-2
+    span:
+    - body
+    - 3143
+    - 3143
+  label: 9 功德莊嚴品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0008_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 7207
+  label: 大乘本生心地觀經卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0008_T_008-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 10 觀心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0008_T_008-mulu-2
+    span:
+    - body
+    - 2277
+    - 2277
+  label: 11 發菩提心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0008_T_008-mulu-3
+    span:
+    - body
+    - 3640
+    - 3640
+  label: 12 成佛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6b0008_T_008-mulu-4
+    span:
+    - body
+    - 5364
+    - 5364
+  label: 13 囑累品
+  type: mulu
+  level: 1
+hash: sha256:9011cfb37ed7737596de51ab8166f92d05c2303785123da16b5c061ce876f976
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
