@@ -19,7 +19,7 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6b0008_000-T.yaml, hash: 'sha256:bfce5b0e6ea22eb0ee0385ca22110a8b2187e8aa1790eb116b829ec428a7c922'}
+  - {seq: 0, filename: KR6b0008_000-T.yaml, hash: 'sha256:2b49a00eb5248a0a5fd1b1cf2fd152872431c30889c41e493c83f5d3c27d693c'}
   - {seq: 1, filename: KR6b0008_001-T.yaml, hash: 'sha256:8aad2b9892c9b5631c5a5bd6f18ac3514db2d8510535979d55442cad74af6b59'}
   - {seq: 2, filename: KR6b0008_002-T.yaml, hash: 'sha256:6ad1cc17ea25b5bcdf3a2647ff37b781175e220fe916662883f087f2ff4daa02'}
   - {seq: 3, filename: KR6b0008_003-T.yaml, hash: 'sha256:8a53e7fc858d74641187b96f1f04cc2df1411c5c22ce4ff01a0d30cb868de5c4'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 7, filename: KR6b0008_007-T.yaml, hash: 'sha256:d5db20551c4fc488bd2d788bb18608505291e4a938ea1d9aa2942a6172b93f24'}
   - {seq: 8, filename: KR6b0008_008-T.yaml, hash: 'sha256:88dc719ec071efe5d4566ac8c1ed67f590386979f7838cafb829e8984ea0b24f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6b0008_000-T.markers.yaml, hash: 'sha256:d42e332fae436a400977d224ee18d1d05dcad6fbbfd7188af484be6640092bcc'}
+  - {seq: 0, role: markers, filename: assets/KR6b0008_000-T.markers.yaml, hash: 'sha256:2687e3edec378d6bd78576e9bd80a5e9c5654bf20f7f56e1ccbe1a152b9a00f1'}
   - {seq: 1, role: markers, filename: assets/KR6b0008_001-T.markers.yaml, hash: 'sha256:22a5e460605112e3fdcf3061f7015838be1a9700379d5c1c0751b4a729433d16'}
   - {seq: 2, role: markers, filename: assets/KR6b0008_002-T.markers.yaml, hash: 'sha256:52ec76b65388bef75d386d54a673fea1ab3fa3bc8cb559bdb2c51907cd3b84e6'}
   - {seq: 3, role: markers, filename: assets/KR6b0008_003-T.markers.yaml, hash: 'sha256:14d5cc001142086410a4e38177566fa42381babd9bca8e317bfaa304083dda43'}
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6b0008_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 大唐新翻譯大乘本生心地觀經序
@@ -269,4 +269,4 @@ table_of_contents:
   label: 13 囑累品
   type: mulu
   level: 1
-hash: sha256:2da4f540fdf05109b6351846ff329ea4446a16cb8b28e286016b61c296ec794e
+hash: sha256:afb2eeb3f4d4fed72e99b1a2e22246489f892fc54476d82c5c8086fa89ec9bc0
